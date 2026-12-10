@@ -10,7 +10,7 @@ accepted on these terms. The git history records who wrote what.
 ## Copyright holders
 
 - Daniel McFeeters (<https://www.pastordaniel.net>)
-- Mark Kent
+- Mark Kent (<https://www.pastormark.us>)
 
 ## Acknowledgements
 
@@ -19,6 +19,6 @@ accepted on these terms. The git history records who wrote what.
 
 Note: ACS, the North American Division and other church or partner organizations use Relief Inventory under the GNU
 GPL, like any other user. Using, deploying or endorsing the software gives an organization no copyright or other
-intellectual property in it, beyond the copyright in any code that it or its staff contribute.
+intellectual property in it.
 
 Third-party components (Laravel, fonts, libraries and so on) are copyright their own authors under their own licenses.
