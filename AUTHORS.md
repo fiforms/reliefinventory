@@ -15,7 +15,10 @@ accepted on these terms. The git history records who wrote what.
 ## Acknowledgements
 
 - Jonathan Cantrell, for taking part in the original design discussions.
-- Adventist Community Services, for its cooperation and participation in the project. ACS uses Relief Inventory under
-  the license above.
+- Adventist Community Services (ACS), for its cooperation and participation in the project.
+
+Note: ACS, the North American Division and other church or partner organizations use Relief Inventory under the GNU
+GPL, like any other user. Using, deploying or endorsing the software gives an organization no copyright or other
+intellectual property in it, beyond the copyright in any code that it or its staff contribute.
 
 Third-party components (Laravel, fonts, libraries and so on) are copyright their own authors under their own licenses.
