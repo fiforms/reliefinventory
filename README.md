@@ -73,7 +73,7 @@ Building from source, running a development instance and running the tests are c
 
 ## Relief Inventory - Open Source Software
 
-### Copyright (C) 2024-2025 Adventist Community Services
+### Copyright (C) 2024-2026 Daniel McFeeters, Mark Kent, and other Relief Inventory contributors
     This program is free software: you can redistribute it and/or modify
     it under the terms of the GNU General Public License as published by
     the Free Software Foundation, either version 3 of the License, or
@@ -87,8 +87,14 @@ Building from source, running a development instance and running the tests are c
     You should have received a copy of the GNU General Public License
     along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
+## Copyright Ownership
+Each contributor keeps the copyright in their own contributions, which they license under GPL-3.0-or-later. Nobody has
+assigned the copyright to any organization. The copyright holders are listed in [AUTHORS.md](AUTHORS.md).
+
+Relief Inventory is developed in cooperation with Adventist Community Services, which uses the software under this license.
+
 ## Original Authors
-This software was originally designed and written by "The Preacher Hackers," a group of Seventh-day Adventist Ministers dedicated to the cause of helping those in need. Original contributing authors include [Daniel McFeeters](https://www.pastordaniel.net), Mark Kent, and Jonathan Cantrell.
+This software was originally designed and written by "The Preacher Hackers," a group of Seventh-day Adventist Ministers dedicated to the cause of helping those in need. It was written by [Daniel McFeeters](https://www.pastordaniel.net) and Mark Kent, with design input from Jonathan Cantrell.
 
 ## Purpose and Rationale
 The **Relief Inventory** project is an open-source software system designed to facilitate the management of donated goods in disaster relief efforts. It allows organizations to efficiently track, store, and distribute donated items to those in need. The goal of this project is to provide a **transparent, accessible, and collaborative** solution that enhances humanitarian aid operations.

@@ -86,7 +86,7 @@ import { Head } from '@inertiajs/vue3';
 
 		<footer class="bg-white border-t">
 			<div class="container mx-auto px-4 py-6 text-center text-gray-600">
-				&copy; {{ new Date().getFullYear() }} Relief Inventory Project,
+				&copy; 2024-{{ new Date().getFullYear() }} Relief Inventory contributors.
 				<a href="https://www.gnu.org/licenses/gpl-3.0.en.html">Licensed under the GNU General Public License v. 3</a>
 			</div>
 		</footer>
